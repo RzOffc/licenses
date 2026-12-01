@@ -1,0 +1,9 @@
+{
+  "licenses": [
+    {
+      "pair_sha256": "MASUKKAN_HASH_HASIL_PERINTAH",
+      "enabled": true,
+      "label": "store-01"
+    }
+  ]
+}
