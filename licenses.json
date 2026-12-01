@@ -1,11 +1,11 @@
 {
   "tokens": [
     {
-      "token": "6844116986:AAFj2hYDSxLxxaFaZkOEdIfgFYxBBg_7GHU", //token bot toko
+      "token": "6844116986:AAFj2hYDSxLxxaFaZkOEdIfgFYxBBg_7GHU",
       "enabled": true
     },
     {
-      "token": "7481510667:AAH75yAhBTFD5rYmd4qqJ6K9j-f8C8A2AaU",  //token bot cs
+      "token": "7481510667:AAH75yAhBTFD5rYmd4qqJ6K9j-f8C8A2AaU",
       "enabled": true
     }
   ]
