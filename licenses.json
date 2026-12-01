@@ -1,9 +1,12 @@
 {
-  "licenses": [
+  "tokens": [
     {
-      "pair_sha256": "0a8ac0f90c43a07ced205ac615e205494627ff050ff1bd6edecf39965b169a97",
-      "enabled": true,
-      "label": "store-01"
+      "token": "TOKEN_BOT_TOKO", //token bot toko
+      "enabled": true
+    },
+    {
+      "token": "TOKEN_BOT_CS",  //token bot cs
+      "enabled": true
     }
   ]
 }
