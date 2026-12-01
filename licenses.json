@@ -1,11 +1,11 @@
 {
   "tokens": [
     {
-      "token": "TOKEN_BOT_TOKO", //token bot toko
+      "token": "6844116986:AAFj2hYDSxLxxaFaZkOEdIfgFYxBBg_7GHU", //token bot toko
       "enabled": true
     },
     {
-      "token": "TOKEN_BOT_CS",  //token bot cs
+      "token": "7481510667:AAH75yAhBTFD5rYmd4qqJ6K9j-f8C8A2AaU",  //token bot cs
       "enabled": true
     }
   ]
